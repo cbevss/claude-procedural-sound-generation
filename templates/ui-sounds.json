@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "sample_rate": 48000,
+  "release": 0.005,
+  "sounds": {
+    "hover": {
+      "role": "pointer enters a control; barely there",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 2400, "attack": 0.002, "decay": 0.025, "gain": 0.06}
+      ]
+    },
+    "click": {
+      "role": "primary press: a filtered tick plus a fast downward blip",
+      "layers": [
+        {"type": "noise", "start": 0, "filter": "highpass", "cutoff": 3500, "q": -3.01, "attack": 0.0005, "decay": 0.008, "gain": 0.22, "seed": 11},
+        {"type": "tone", "start": 0, "freq": 2200, "freq_end": 1100, "glide": 0.018, "attack": 0.001, "decay": 0.035, "gain": 0.24}
+      ]
+    },
+    "tap": {
+      "role": "soft touch press: lower and rounder than click",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 620, "freq_end": 410, "glide": 0.03, "attack": 0.002, "decay": 0.06, "gain": 0.3},
+        {"type": "noise", "start": 0, "filter": "bandpass", "cutoff": 1800, "q": 1.2, "attack": 0.0005, "decay": 0.012, "gain": 0.12, "seed": 12}
+      ]
+    },
+    "toggle_on": {
+      "role": "state turned on: two notes a fourth up",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 659.25, "attack": 0.003, "decay": 0.07, "gain": 0.22},
+        {"type": "tone", "start": 0.055, "freq": 880, "attack": 0.003, "decay": 0.11, "gain": 0.24}
+      ]
+    },
+    "toggle_off": {
+      "role": "state turned off: the same two notes falling, quieter",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 880, "attack": 0.003, "decay": 0.07, "gain": 0.18},
+        {"type": "tone", "start": 0.055, "freq": 659.25, "attack": 0.003, "decay": 0.11, "gain": 0.18}
+      ]
+    },
+    "success": {
+      "role": "task completed: rising major arpeggio with an octave shimmer",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 783.99, "attack": 0.004, "decay": 0.16, "gain": 0.2},
+        {"type": "tone", "start": 0.07, "freq": 987.77, "attack": 0.004, "decay": 0.18, "gain": 0.2},
+        {"type": "tone", "start": 0.14, "freq": 1174.66, "attack": 0.004, "decay": 0.36, "gain": 0.22},
+        {"type": "tone", "start": 0.14, "freq": 2349.32, "attack": 0.004, "decay": 0.22, "gain": 0.05}
+      ]
+    },
+    "error": {
+      "role": "action refused: low falling pair with a beating second partial",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 233.08, "attack": 0.004, "decay": 0.12, "gain": 0.24},
+        {"type": "tone", "start": 0, "freq": 246.94, "attack": 0.004, "decay": 0.12, "gain": 0.16},
+        {"type": "tone", "start": 0.11, "freq": 185, "attack": 0.004, "decay": 0.22, "gain": 0.26},
+        {"type": "tone", "start": 0.11, "freq": 370, "attack": 0.004, "decay": 0.1, "gain": 0.08}
+      ]
+    },
+    "notification": {
+      "role": "attention wanted: a bell-like pair with inharmonic partials",
+      "layers": [
+        {"type": "tone", "start": 0, "freq": 1046.5, "attack": 0.002, "decay": 0.45, "gain": 0.2},
+        {"type": "tone", "start": 0, "freq": 2887, "attack": 0.002, "decay": 0.18, "gain": 0.06},
+        {"type": "tone", "start": 0.13, "freq": 1396.91, "attack": 0.002, "decay": 0.6, "gain": 0.18},
+        {"type": "tone", "start": 0.13, "freq": 3855, "attack": 0.002, "decay": 0.2, "gain": 0.05}
+      ]
+    },
+    "panel_open": {
+      "role": "panel or sheet slides in: a short rising air sweep",
+      "layers": [
+        {"type": "noise", "start": 0, "filter": "bandpass", "cutoff": 500, "cutoff_end": 3200, "glide": 0.18, "q": 1.4, "attack": 0.09, "decay": 0.14, "gain": 0.3, "seed": 13}
+      ]
+    }
+  }
+}

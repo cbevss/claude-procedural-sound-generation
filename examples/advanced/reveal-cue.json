@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "fps": 25,
+  "length_frames": 160,
+  "hit_frame": 90,
+  "gap_frames": 3,
+  "mix_peak_dbtp": -2.0,
+  "layers": [
+    {"stem": "build", "recipe": "riser", "seed": 31, "anchor": "end_s", "at": "gap", "gain_db": -6, "params": {"duration": 3.0, "noise_end_hz": 10000}},
+    {"stem": "hit", "recipe": "impact", "seed": 32, "anchor": "hit_s", "at": "hit", "gain_db": 0, "params": {"duration": 2.4, "sub_db": -60}},
+    {"stem": "low", "recipe": "sub_drop", "seed": 33, "anchor": "start_s", "at": "hit", "gain_db": -9, "params": {"duration": 1.6, "start_hz": 60}},
+    {"stem": "tail", "recipe": "downlifter", "seed": 34, "anchor": "start_s", "at": "hit", "gain_db": -12},
+    {"stem": "accent", "recipe": "chime", "seed": 35, "anchor": "hit_s", "at": "hit", "gain_db": -10, "params": {"pitch_hz": 784, "duration": 2.0}}
+  ]
+}

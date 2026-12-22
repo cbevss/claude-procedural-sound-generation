@@ -1,0 +1,177 @@
+{
+  "whoosh_fast": {
+    "anchors": {
+      "pass_s": 0.3025
+    },
+    "duration_s": 0.55,
+    "channels": 2,
+    "sample_peak_dbfs": -3.83,
+    "true_peak_dbtp": -3.0,
+    "peak_above_500hz_dbfs": -5.32,
+    "rms_dbfs": -22.96,
+    "dc_dbfs": -128.08,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -65.43,
+    "onset_ms": 10.77,
+    "peak_time_s": 0.2905,
+    "centroid_hz": 2760.5,
+    "below_100hz_db": -16.15,
+    "100_500hz_db": -4.3,
+    "500_4000hz_db": -3.92,
+    "above_4000hz_db": -7.02,
+    "mono_fold_db": -0.6
+  },
+  "whoosh_heavy": {
+    "anchors": {
+      "pass_s": 0.715
+    },
+    "duration_s": 1.3,
+    "channels": 2,
+    "sample_peak_dbfs": -3.04,
+    "true_peak_dbtp": -3.0,
+    "peak_above_500hz_dbfs": -8.91,
+    "rms_dbfs": -22.94,
+    "dc_dbfs": -125.27,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -66.17,
+    "onset_ms": 12.77,
+    "peak_time_s": 0.7483,
+    "centroid_hz": 924.7,
+    "below_100hz_db": -5.06,
+    "100_500hz_db": -3.39,
+    "500_4000hz_db": -7.29,
+    "above_4000hz_db": -13.66,
+    "mono_fold_db": -0.51
+  },
+  "impact_deep": {
+    "anchors": {
+      "hit_s": 0.0
+    },
+    "duration_s": 2.0,
+    "channels": 2,
+    "sample_peak_dbfs": -1.01,
+    "true_peak_dbtp": -1.0,
+    "peak_above_500hz_dbfs": -12.57,
+    "rms_dbfs": -20.33,
+    "dc_dbfs": -115.53,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -168.96,
+    "onset_ms": 0.1,
+    "peak_time_s": 0.0274,
+    "centroid_hz": 120.3,
+    "below_100hz_db": -2.71,
+    "100_500hz_db": -3.42,
+    "500_4000hz_db": -20.54,
+    "above_4000hz_db": -28.83,
+    "mono_fold_db": -0.04
+  },
+  "impact_tight": {
+    "anchors": {
+      "hit_s": 0.0
+    },
+    "duration_s": 0.9,
+    "channels": 2,
+    "sample_peak_dbfs": -1.01,
+    "true_peak_dbtp": -1.0,
+    "peak_above_500hz_dbfs": -8.42,
+    "rms_dbfs": -19.23,
+    "dc_dbfs": -107.29,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -124.63,
+    "onset_ms": 0.1,
+    "peak_time_s": 0.0255,
+    "centroid_hz": 256.2,
+    "below_100hz_db": -12.93,
+    "100_500hz_db": -0.37,
+    "500_4000hz_db": -15.5,
+    "above_4000hz_db": -24.67,
+    "mono_fold_db": -0.08
+  },
+  "riser_3s": {
+    "anchors": {
+      "end_s": 3.0
+    },
+    "duration_s": 3.0,
+    "channels": 2,
+    "sample_peak_dbfs": -3.01,
+    "true_peak_dbtp": -3.0,
+    "peak_above_500hz_dbfs": -3.01,
+    "rms_dbfs": -24.53,
+    "dc_dbfs": -157.2,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -13.85,
+    "onset_ms": 285.33,
+    "peak_time_s": 2.9463,
+    "centroid_hz": 4718.6,
+    "below_100hz_db": -60.79,
+    "100_500hz_db": -10.84,
+    "500_4000hz_db": -4.19,
+    "above_4000hz_db": -2.71,
+    "mono_fold_db": -2.2
+  },
+  "downlifter_2s": {
+    "anchors": {
+      "start_s": 0.0
+    },
+    "duration_s": 2.0,
+    "channels": 2,
+    "sample_peak_dbfs": -4.15,
+    "true_peak_dbtp": -4.0,
+    "peak_above_500hz_dbfs": -5.73,
+    "rms_dbfs": -22.72,
+    "dc_dbfs": -85.77,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -114.42,
+    "onset_ms": 0.35,
+    "peak_time_s": 0.0297,
+    "centroid_hz": 1530.2,
+    "below_100hz_db": -8.08,
+    "100_500hz_db": -5.44,
+    "500_4000hz_db": -3.62,
+    "above_4000hz_db": -9.06,
+    "mono_fold_db": -2.72
+  },
+  "sub_drop": {
+    "anchors": {
+      "start_s": 0.0
+    },
+    "duration_s": 1.8,
+    "channels": 1,
+    "sample_peak_dbfs": -2.01,
+    "true_peak_dbtp": -2.0,
+    "peak_above_500hz_dbfs": -33.26,
+    "rms_dbfs": -12.7,
+    "dc_dbfs": -112.92,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -111.87,
+    "onset_ms": 0.5,
+    "peak_time_s": 0.012,
+    "centroid_hz": 84.5,
+    "below_100hz_db": -0.09,
+    "100_500hz_db": -16.71,
+    "500_4000hz_db": -52.31,
+    "above_4000hz_db": -103.7
+  },
+  "chime_reveal": {
+    "anchors": {
+      "hit_s": 0.0
+    },
+    "duration_s": 2.5,
+    "channels": 2,
+    "sample_peak_dbfs": -6.03,
+    "true_peak_dbtp": -6.0,
+    "peak_above_500hz_dbfs": -5.76,
+    "rms_dbfs": -23.01,
+    "dc_dbfs": -114.36,
+    "edge_dbfs": -200.0,
+    "tail_peak_dbfs": -148.45,
+    "onset_ms": 0.17,
+    "peak_time_s": 0.004,
+    "centroid_hz": 1515.9,
+    "below_100hz_db": -36.0,
+    "100_500hz_db": -8.41,
+    "500_4000hz_db": -0.78,
+    "above_4000hz_db": -16.97,
+    "mono_fold_db": -2.7
+  }
+}

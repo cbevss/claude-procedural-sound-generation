@@ -1,0 +1,11 @@
+{
+  "name": "ui-sound-parity",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "render": "node render_offline.mjs --out out/web"
+  },
+  "devDependencies": {
+    "playwright-core": "1.63.0"
+  }
+}

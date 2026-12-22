@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>UI sound family</title>
+  <style>
+    body { font: 16px/1.5 system-ui, sans-serif; max-width: 40rem; margin: 2rem auto; padding: 0 1rem; }
+    button { font: inherit; padding: 0.5rem 0.9rem; margin: 0 0.4rem 0.6rem 0; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <h1>UI sound family</h1>
+  <p><label><input type="checkbox" id="mute"> Mute</label>
+     <label>Volume <input type="range" id="volume" min="0" max="1" step="0.05" value="1"></label></p>
+  <div id="buttons"></div>
+  <p id="status" role="status">Press a button to start audio.</p>
+  <script type="module">
+    import { createUiPlayer } from "../../scripts/webaudio/ui-sounds.mjs";
+
+    const spec = await (await fetch("../../templates/ui-sounds.json")).json();
+    const ui = createUiPlayer(spec);
+    const status = document.querySelector("#status");
+
+    for (const [name, sound] of Object.entries(spec.sounds)) {
+      const button = document.createElement("button");
+      button.type = "button";
+      button.textContent = name.replaceAll("_", " ");
+      button.title = sound.role;
+      button.addEventListener("click", () => {
+        ui.play(name);
+        status.textContent = `${name}: ${sound.role}`;
+      });
+      document.querySelector("#buttons").append(button);
+    }
+    document.querySelector("#mute").addEventListener("change", (e) => ui.setMuted(e.target.checked));
+    document.querySelector("#volume").addEventListener("input", (e) => ui.setVolume(Number(e.target.value)));
+  </script>
+</body>
+</html>
